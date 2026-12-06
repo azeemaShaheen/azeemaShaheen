@@ -6,6 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-BE185D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azeema-shaheen-2b2930273/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-881337?style=for-the-badge&logo=vercel&logoColor=white)](https://azeema-portfolio.vercel.app/)
+[![Resume](https://img.shields.io/badge/Resume-9D174D?style=for-the-badge&logo=readdotcv&logoColor=white)](https://azeema-resume.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-DB2777?style=for-the-badge&logo=gmail&logoColor=white)](mailto:azeemashaheen.work@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=azeemaShaheen&style=flat-square&color=db2777&label=Profile+Views)
