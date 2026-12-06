@@ -1,129 +1,222 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:cb4b16,50:b58900,100:268bd2&height=200&section=header&text=AZEEMA%20SHAHEEN&fontSize=50&fontColor=fdf6e3&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Data%20Science%20Undergraduate%20%7C%20Oracle%20APEX%20Developer&descAlignY=55&descColor=fdf6e3)
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-268bd2?style=for-the-badge&logo=linkedin&logoColor=fdf6e3)](https://www.linkedin.com/in/azeema-shaheen-2b2930273/)
-[![Gmail](https://img.shields.io/badge/Gmail-cb4b16?style=for-the-badge&logo=gmail&logoColor=fdf6e3)](mailto:azeemashaheen136@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-657b83?style=for-the-badge&logo=github&logoColor=fdf6e3)](https://github.com/azeemaShaheen)
-![Profile Views](https://komarev.com/ghpvc/?username=azeemaShaheen&style=for-the-badge&color=cb4b16)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:881337,50:db2777,100:f9a8d4&height=220&section=header&text=Azeema%20Shaheen&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Computer%20Science%20Graduate&descAlignY=56&descSize=17)
+
+### Building practical solutions through code, design and data.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-BE185D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azeema-shaheen-2b2930273/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-881337?style=for-the-badge&logo=vercel&logoColor=white)](https://azeema-portfolio.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-DB2777?style=for-the-badge&logo=gmail&logoColor=white)](mailto:azeemashaheen.work@gmail.com)
+
+![Profile Views](https://komarev.com/ghpvc/?username=azeemaShaheen&style=flat-square&color=db2777&label=Profile+Views)
 
 </div>
 
 ---
 
-## 🌿 About Me
+## 🌷 About Me
 
-I am a Computer Science student at **COMSATS University Islamabad** with hands-on experience in frontend development, Firebase-based applications, Oracle APEX, SQL, and PL/SQL.
+I'm **Azeema Shaheen**, a Computer Science graduate and Full-Stack Developer with hands-on experience in building responsive, database-driven web applications.
 
-I enjoy building practical applications with clean UI, role-based systems, dashboards, authentication flows, and database-driven features. My current Final Year Project is **HeavyLift Marketplace** — a web-based heavy machinery rental platform built using Oracle APEX and Oracle Database.
+My primary focus is software and web development, complemented by practical experience in data science, machine learning, and infrastructure technologies.
 
-- 🎓 **BSc Computer Science** — COMSATS University Islamabad *(2022–2026)*
-- 📜 **Frontend Development Diploma** — Institute of Emerging Careers *(Nov 2025–Apr 2026)*
-- 💼 **Software Developer Intern** — Enterprise apps with Oracle APEX, SQL & PL/SQL *(Jun–Aug 2024)*
-- 📍 Based in **Pakistan**
-
----
-
-## 🛠️ Technical Skills
-
-### 🎨 Frontend Development
-![HTML5](https://img.shields.io/badge/HTML5-cb4b16?style=flat-square&logo=html5&logoColor=fdf6e3)
-![CSS3](https://img.shields.io/badge/CSS3-268bd2?style=flat-square&logo=css3&logoColor=fdf6e3)
-![JavaScript](https://img.shields.io/badge/JavaScript-b58900?style=flat-square&logo=javascript&logoColor=fdf6e3)
-![React](https://img.shields.io/badge/React-2aa198?style=flat-square&logo=react&logoColor=fdf6e3)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-6c71c4?style=flat-square&logo=bootstrap&logoColor=fdf6e3)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-268bd2?style=flat-square&logo=tailwind-css&logoColor=fdf6e3)
-![Redux](https://img.shields.io/badge/Redux-6c71c4?style=flat-square&logo=redux&logoColor=fdf6e3)
-
-### 💻 Languages & Backend
-![Python](https://img.shields.io/badge/Python-268bd2?style=flat-square&logo=python&logoColor=fdf6e3)
-![Java](https://img.shields.io/badge/Java-cb4b16?style=flat-square&logo=openjdk&logoColor=fdf6e3)
-![C++](https://img.shields.io/badge/C++-657b83?style=flat-square&logo=c%2B%2B&logoColor=fdf6e3)
-![SQL](https://img.shields.io/badge/SQL-268bd2?style=flat-square&logo=mysql&logoColor=fdf6e3)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-cb4b16?style=flat-square&logo=oracle&logoColor=fdf6e3)
-
-### 🗄️ Database & Tools
-![Oracle APEX](https://img.shields.io/badge/Oracle%20APEX-cb4b16?style=flat-square&logo=oracle&logoColor=fdf6e3)
-![Oracle DB](https://img.shields.io/badge/Oracle%20DB-cb4b16?style=flat-square&logo=oracle&logoColor=fdf6e3)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-268bd2?style=flat-square&logo=postgresql&logoColor=fdf6e3)
-![Firebase](https://img.shields.io/badge/Firebase-b58900?style=flat-square&logo=firebase&logoColor=fdf6e3)
-![Git](https://img.shields.io/badge/Git-cb4b16?style=flat-square&logo=git&logoColor=fdf6e3)
-![VS Code](https://img.shields.io/badge/VSCode-268bd2?style=flat-square&logo=visual-studio-code&logoColor=fdf6e3)
-![Figma](https://img.shields.io/badge/Figma-cb4b16?style=flat-square&logo=figma&logoColor=fdf6e3)
-![Postman](https://img.shields.io/badge/Postman-b58900?style=flat-square&logo=postman&logoColor=fdf6e3)
-
-### 📊 Data Science & Analytics
-![Power BI](https://img.shields.io/badge/Power%20BI-b58900?style=flat-square&logo=powerbi&logoColor=fdf6e3)
-![RapidMiner](https://img.shields.io/badge/RapidMiner-cb4b16?style=flat-square&logoColor=fdf6e3)
+- 🎓 BS Computer Science — COMSATS University Islamabad, Wah Campus
+- 💻 Full-Stack Web Development
+- 📊 Data Science & Machine Learning
+- ⚙️ DevOps & Infrastructure
+- 💼 Currently a Data Centre Intern at NTC
+- 🌍 Open to on-site, hybrid and remote opportunities
 
 ---
 
-## 🚀 Featured Projects
+## 💻 Technical Stack
 
-| Project | Live Demo | Source Code | Tech Stack |
-|---------|-----------|-------------|------------|
-| 🛒 PickBazar E-Commerce App | [Live](https://pickbazar-app-using-react.vercel.app) | [GitHub](https://github.com/azeemaShaheen/pickbazar-app-using-react) | React · Redux · Firebase |
-| 🌤️ Weather App | [Live](https://app-weather-using-react.vercel.app) | [GitHub](https://github.com/azeemaShaheen/App-Weather-using-react) | React · OpenWeather API · CSS |
-| 🏠 Estate CRM | [Live](https://final-project-estate-crm.vercel.app) | [GitHub](https://github.com/azeemaShaheen/FinalProject-Estate-CRM-) | React · Firebase |
-| 🏗️ HeavyLift Marketplace | Coming Soon | Academic Project | Oracle APEX · PL/SQL · Oracle DB |
+### Frontend Development
+
+![HTML5](https://img.shields.io/badge/HTML5-881337?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-881337?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-881337?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-881337?style=flat-square&logo=react&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-881337?style=flat-square&logo=redux&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-881337?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-881337?style=flat-square&logo=bootstrap&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-881337?style=flat-square&logo=reactrouter&logoColor=white)
+
+### Backend Development
+
+![Node.js](https://img.shields.io/badge/Node.js-BE185D?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-BE185D?style=flat-square&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-BE185D?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-BE185D?style=flat-square)
+![PL/SQL](https://img.shields.io/badge/PL%2FSQL-BE185D?style=flat-square)
+
+### Databases & Platforms
+
+![MongoDB](https://img.shields.io/badge/MongoDB-DB2777?style=flat-square&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DB2777?style=flat-square&logo=firebase&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle_Database-DB2777?style=flat-square&logo=oracle&logoColor=white)
+![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-DB2777?style=flat-square)
+
+### Data Science & Analytics
+
+![Python](https://img.shields.io/badge/Python-9D174D?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-9D174D?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-9D174D?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-9D174D?style=flat-square&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-9D174D?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-9D174D?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-9D174D?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-9D174D?style=flat-square&logo=jupyter&logoColor=white)
+
+**Core concepts:** Machine Learning, Data Preprocessing, Exploratory Data Analysis (EDA), Data Visualization and Statistical Analysis.
+
+### DevOps & Infrastructure
+
+![Linux](https://img.shields.io/badge/Linux-BE185D?style=flat-square&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-BE185D?style=flat-square&logo=docker&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-BE185D?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-BE185D?style=flat-square&logo=grafana&logoColor=white)
+
+### Development & Management Tools
+
+![Git](https://img.shields.io/badge/Git-DB2777?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-DB2777?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-DB2777?style=flat-square)
+![Figma](https://img.shields.io/badge/Figma-DB2777?style=flat-square&logo=figma&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-DB2777?style=flat-square&logo=jira&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-DB2777?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
-## 📌 Project Highlights
+## ✨ Featured Projects
 
-### 🛒 PickBazar E-Commerce App
-A responsive e-commerce web application with Firebase authentication, product listing, cart management, and Redux Toolkit for scalable state handling. Features full authentication flow (Login, Register, Forgot Password) with form validation via React Hook Form & Yup, plus dynamic category filtering via external API.
+### 01. JobTrack — Job Application Management Platform
 
-### 🌤️ Weather App
-A real-time weather application that fetches live weather data using the OpenWeather API and displays temperature, humidity, and conditions through a clean React interface. Deployed on Vercel.
+A full-stack web application designed to help users organize, manage and track their job applications through a centralized platform.
 
-### 🏠 Estate CRM — Real Estate Management System
-A real estate management system with role-based dashboards for **Admin**, **Seller**, and **Applicant** users. Features Firebase Authentication, protected routing, property management, applicant request forms with amenities and budget filtering, and a full Admin panel with activity tracking.
+**Key features:** User authentication, application management and database integration.
 
-### 🏗️ HeavyLift Marketplace *(Final Year Project)*
-A heavy machinery rental platform with provider and renter roles, machinery listings, booking system, map-based search, messaging, payments, reviews, notifications, and admin management — built on Oracle APEX and Oracle Database.
+**Tech Stack:** React · Node.js · Express.js · MongoDB
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-BE185D?style=flat-square&logo=vercel&logoColor=white)](https://jobtrack-frontend-delta.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-881337?style=flat-square&logo=github&logoColor=white)](https://github.com/azeemaShaheen/jobtrack-fullstack)
 
 ---
 
-## 📊 GitHub Analytics
+### 02. HeavyLift — Machinery Rental Marketplace
+
+A database-driven heavy machinery rental marketplace developed as my Final Year Project, connecting machinery providers with potential renters.
+
+**Key features:**
+
+- Provider and renter roles
+- Machinery listings and rental bookings
+- Map-based search
+- Messaging and payment workflows
+- Reviews and notifications
+- Administrative management
+
+**Tech Stack:** Oracle APEX · Oracle Database · SQL · PL/SQL
+
+![Status](https://img.shields.io/badge/Status-Completed-9D174D?style=flat-square)
+![Deployment](https://img.shields.io/badge/Deployment-Not_Deployed-DB2777?style=flat-square)
+![Project](https://img.shields.io/badge/Final_Year_Project-881337?style=flat-square)
+
+---
+
+### 03. EstateCRM — Real Estate Management System
+
+A multi-role property management platform with dedicated dashboards for administrators, sellers and applicants.
+
+**Key features:** Firebase authentication, protected routing, property management, applicant requests and administrative controls.
+
+**Tech Stack:** React · Firebase
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-BE185D?style=flat-square&logo=vercel&logoColor=white)](https://final-project-estate-crm.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-881337?style=flat-square&logo=github&logoColor=white)](https://github.com/azeemaShaheen/FinalProject-Estate-CRM-)
+
+---
+
+### 04. PickBazar — E-commerce Application
+
+A responsive e-commerce application featuring product browsing, user authentication, category filtering and dynamic shopping cart management.
+
+**Key features:** Firebase authentication, Redux state management, external API integration and form validation.
+
+**Tech Stack:** React · Redux Toolkit · Firebase
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-BE185D?style=flat-square&logo=vercel&logoColor=white)](https://pickbazar-app-using-react.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-881337?style=flat-square&logo=github&logoColor=white)](https://github.com/azeemaShaheen/pickbazar-app-using-react)
+
+---
+
+### 05. Weather Application
+
+A responsive weather application that retrieves real-time weather information using the OpenWeather API.
+
+**Tech Stack:** React · OpenWeather API · CSS
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-BE185D?style=flat-square&logo=vercel&logoColor=white)](https://app-weather-using-react.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-881337?style=flat-square&logo=github&logoColor=white)](https://github.com/azeemaShaheen/App-Weather-using-react)
+
+---
+
+## 💼 Professional Experience
+
+### National Telecommunication Corporation (NTC)
+
+**Data Centre Intern**  
+*November 2026 – Present*
+
+- Linux server administration and virtualized environments.
+- Infrastructure monitoring and alerting with Prometheus and Grafana.
+- Docker and container monitoring.
+- Centralized logging, load balancing and system troubleshooting.
+
+### Fintash
+
+**Software Developer Intern**  
+*June 2024 – August 2024*
+
+- Database-driven application development using Oracle APEX.
+- SQL and PL/SQL programming.
+- CRUD operations, validations and role-based access control.
+- Application debugging and backend business logic.
+
+---
+
+## 🎓 Education
+
+**COMSATS University Islamabad, Wah Campus**
+
+Bachelor of Science in Computer Science  
+2022 – 2026
+
+---
+
+## 📜 Certifications & Professional Development
+
+- Frontend Development Diploma — Institute of Emerging Careers
+- Jira Scrum Kanban for Agile Projects — Udemy
+- Project Management — Project Management Institute
+- GenAI for Project Managers — Project Management Institute
+
+---
+
+## 💌 Let's Connect
+
+I'm open to junior software engineering, full-stack development, frontend development and related technical opportunities.
 
 <div align="center">
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=azeemaShaheen&theme=solarized-light&hide_border=true&background=fdf6e3&stroke=cb4b16&ring=cb4b16&fire=b58900&currStreakLabel=268bd2)](https://github.com/azeemaShaheen)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-881337?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azeema-shaheen-2b2930273/)
+[![Email](https://img.shields.io/badge/Send_an_Email-BE185D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:azeemashaheen.work@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Explore_My_Work-DB2777?style=for-the-badge&logo=vercel&logoColor=white)](https://azeema-portfolio.vercel.app/)
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=azeemaShaheen&bg_color=fdf6e3&color=657b83&line=cb4b16&point=b58900&area=true&hide_border=true)](https://github.com/azeemaShaheen)
+<br/>
 
-</div>
+*Building with purpose. Learning with curiosity. Growing with every project.*
 
----
-
-## 🏆 Certifications
-
-- 📜 **Frontend Development Diploma** — Institute of Emerging Careers
-- 📋 **Jira Scrum Kanban for Agile** — Udemy
-- 🎯 **Project Management** — Project Management Institution
-- 🤖 **GenAI for Project Managers** — Project Management Institution
-
----
-
-## 🤝 Let's Connect
-
-I am open to **frontend development**, **Oracle APEX**, **database-driven applications**, internships, and junior developer opportunities.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-268bd2?style=for-the-badge&logo=linkedin&logoColor=fdf6e3)](https://www.linkedin.com/in/azeema-shaheen-2b2930273/)
-[![Email](https://img.shields.io/badge/Send%20an%20Email-cb4b16?style=for-the-badge&logo=gmail&logoColor=fdf6e3)](mailto:azeemashaheen136@gmail.com)
-[![GitHub](https://img.shields.io/badge/Follow%20on%20GitHub-657b83?style=for-the-badge&logo=github&logoColor=fdf6e3)](https://github.com/azeemaShaheen)
-
-</div>
-
----
-
-<div align="center">
-
-*"Build simple. Design clean. Improve constantly."*
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:268bd2,50:b58900,100:cb4b16&height=100&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:f9a8d4,50:db2777,100:881337&height=120&section=footer)
 
 </div>
